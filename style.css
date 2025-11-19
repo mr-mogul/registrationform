@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif ;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container{
+    width: 90%;
+    height: 90%;
+    border: 0px solid red;
+    display: flex;
+    box-shadow: 2px 5px 8px rgba(0, 0, 0, 0.3);
+}
+.image{
+    width: 70%;
+    height: 100%;
+    border: 0px solid green;
+    background-image: url(woman.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.form{
+    width: 30%;
+    height: 100%;
+    border: 0 solid black;
+    
+}
+.gradient{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(red, black);
+    opacity: 0.4;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+label{
+    margin-top: 1rem;
+}
+input{
+    border: none;
+    outline: none;
+    border-bottom: 1px solid #ccc;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+input[type="submit"]{
+    background: linear-gradient(red, black);
+    color: white;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    padding-right: 4rem;
+    padding-left: 4rem;
+
+}
+
+.auth{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+}
